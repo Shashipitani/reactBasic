@@ -1,7 +1,7 @@
 {
   "name": "reactcourse",
   "version": "1.0.0",
-  "source":"index.html",
+  "source": "index.html",
   "description": "ignition of react app",
   "homepage": "https://github.com/Shashipitani/reactBasic#readme",
   "bugs": {
@@ -17,16 +17,22 @@
   "scripts": {
     "test": "jest",
     "start": "parcel",
-    "build":"parcel build"
+    "build": "parcel build"
   },
   "devDependencies": {
     "parcel": "^2.16.4"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7",
+    "react-router-dom": "^7.18.7"
   },
   "browserslist": [
     "last 1 Chrome version"
-  ]
+  ],
+  "allowScripts": {
+    "react-router-dom@7.18.7": true
+  }
 }
